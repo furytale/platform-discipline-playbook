@@ -1,4 +1,4 @@
-# Discovery Playbook
+# Platform Discipline Playbook
 
 **What to find out, what to rely on, and when to act.**
 
